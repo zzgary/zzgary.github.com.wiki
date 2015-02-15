@@ -1,1 +1,0 @@
-Here I list my knowledge structure about Computer Science and Human-Computer Interaction. I will list every item with start date and related sources since I always learn stuffs from Google, it would be easy to follow and review.
